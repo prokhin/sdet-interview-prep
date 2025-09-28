@@ -1,0 +1,24 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# Allure
+allure-results/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# Logs
+*.log
+ajcore.*.txt
+
+# other
+.allure/
